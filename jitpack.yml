@@ -1,0 +1,5 @@
+# Read by https://jitpack.io when someone asks for a version.
+jdk:
+  - openjdk21
+install:
+  - ./gradlew publishToMavenLocal

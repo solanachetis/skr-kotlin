@@ -1,0 +1,11 @@
+{
+  "name": "skr-kotlin-parity",
+  "private": true,
+  "description": "Asks the official @solana-mobile/skr-domain for the answers that skr-kotlin has to give.",
+  "type": "module",
+  "scripts": { "generate": "node generate.mjs" },
+  "dependencies": {
+    "@solana-mobile/skr-domain": "1.2.0",
+    "@solana/kit": "8.4.0"
+  }
+}

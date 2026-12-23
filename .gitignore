@@ -1,0 +1,42 @@
+# Secrets: never commit
+*.jks
+*.keystore
+*.pem
+*.key
+keypair*.json
+*-keypair.json
+id.json
+.env
+.env.*
+local.properties
+keystore.properties
+secrets.properties
+google-services.json
+
+# Android / Gradle build output
+.gradle/
+build/
+captures/
+*.apk
+*.aab
+*.iml
+.idea/
+.cxx/
+.externalNativeBuild/
+
+# Node (dApp Store CLI)
+node_modules/
+
+# Screenshots and videos not yet privacy-checked
+medias/brut/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Kotlin compiler cache
+.kotlin/
+
+# Local Node tooling
+tools/parity/node_modules/

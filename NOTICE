@@ -1,0 +1,9 @@
+skr-kotlin
+Copyright 2026 Chetis
+
+The rules for reading .skr names (program addresses, seeds, account layouts, normalization) are ported to Kotlin from
+@solana-mobile/skr-domain 1.2.0, https://github.com/solana-mobile/skr-js
+Copyright 2026 Solana Mobile, licensed under the Apache License, Version 2.0.
+Changes: rewritten in Kotlin, with stricter account checks listed in README.md.
+
+This is an unofficial community library. It is not made, endorsed or maintained by Solana Mobile or AllDomains.
